@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/fpga-review-motion.svg" alt="FPGA and SoPC review map" width="100%" />
+  <img src="assets/fpga-review-motion.svg" alt="FPGA systems review map for Verilog, Avalon-MM, Nios II, and Typst" width="100%" />
 </p>
 
 This repository collects FPGA and embedded-system coursework built around Verilog, Quartus Prime, Platform Designer/Qsys, Avalon memory-mapped peripherals, and Nios II C applications. It is a review archive rather than one production IP core.
@@ -74,9 +74,9 @@ The faculty-facing review material remains in Vietnamese. This README and all re
 | Artifact | Purpose |
 |---|---|
 | [Compiled review notes](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/Embedded-Systems-FPGA-Review.pdf) | 70-page FPGA and SoPC review document |
-| [Source snapshot](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/embedded-systems-fpga-review-labs-source-v1.2.2.zip) | Full tracked Verilog, Qsys, Quartus, Nios II C, and Typst source |
+| [Source snapshot](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/embedded-systems-fpga-review-labs-source-v1.2.3.zip) | Full tracked Verilog, Qsys, Quartus, Nios II C, and Typst source |
 | [Hardware-software flow GIF](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/fpga-review-flow.gif) | Animated review sequence |
-| [Review map SVG](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/fpga-review-motion.svg) | Stable English lab map |
+| [Review map SVG](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/fpga-review-motion.svg) | FPGA lab map with English labels |
 | [Portfolio SVG](https://github.com/lhlizdabezt/embedded-systems-fpga-review-labs/releases/latest/download/portfolio-motion.svg) | Stable profile embed |
 
 ## Review checklist

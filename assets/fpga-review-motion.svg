@@ -1,43 +1,41 @@
 <svg width="1100" height="300" viewBox="0 0 1100 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">FPGA SoPC review motion banner</title>
-  <desc id="desc">Line-free animated SVG banner for Verilog, Avalon-MM, Nios II C and Typst documentation.</desc>
+  <title id="title">FPGA Systems Review</title>
+  <desc id="desc">Laboratory review map covering Verilog, Avalon-MM, Nios II, and Typst.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="300">
+    <linearGradient id="bg" x2="100%" y2="100%">
       <stop offset="0" stop-color="#08111f"/>
-      <stop offset="0.48" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#0f172a"/>
       <stop offset="1" stop-color="#102a43"/>
     </linearGradient>
     <style>
-      .title { font: 800 46px Segoe UI, Arial, sans-serif; fill: #ffffff; letter-spacing: 0; }
-      .label { font: 700 20px Segoe UI, Arial, sans-serif; fill: #e5f4ff; letter-spacing: 0; }
-      .small { font: 650 16px Segoe UI, Arial, sans-serif; fill: #a7c7e7; letter-spacing: 0; }
-      .mono { font: 700 15px Consolas, monospace; fill: #a7f3d0; }
-      .chip { fill: rgba(15, 23, 42, 0.88); stroke: #38bdf8; stroke-width: 1.2; }
+      .title { font: 700 51px Segoe UI, Arial, sans-serif; fill: #ffffff; }
+      .subtitle { font: 500 23px Segoe UI, Arial, sans-serif; fill: #b6d4f0; }
+      .label { font: 700 25px Segoe UI, Arial, sans-serif; fill: #e5f4ff; }
+      .detail { font: 500 19px Segoe UI, Arial, sans-serif; fill: #b6d4f0; }
+      .card { fill: #0f172a; stroke: #38bdf8; stroke-width: 1.2; }
     </style>
   </defs>
   <rect width="1100" height="300" rx="26" fill="url(#bg)"/>
-  <text x="58" y="54" class="mono">FPGA embedded systems review workspace</text>
-  <text x="58" y="105" class="title">Verilog IP -> Avalon-MM -> Nios II C</text>
-  <text x="58" y="136" class="small">Quartus Prime - Platform Designer - PIO - Timer - DMA - Typst notes</text>
-  <g transform="translate(120 162)">
-    <rect class="chip" width="144" height="78" rx="14"/>
-    <text x="24" y="35" class="label">Verilog</text>
-    <text x="24" y="58" class="small">Custom IP</text>
+  <text x="63" y="91" class="title">FPGA Systems Review</text>
+  <text x="63" y="132" class="subtitle">DE10-Standard labs in Quartus Prime and Platform Designer</text>
+  <g transform="translate(63 166)">
+    <rect class="card" width="218" height="89" rx="14"/>
+    <text x="20" y="36" class="label">Verilog</text>
+    <text x="20" y="65" class="detail">Custom peripherals</text>
   </g>
-  <g transform="translate(330 162)">
-    <rect class="chip" width="154" height="78" rx="14"/>
-    <text x="24" y="35" class="label">Avalon-MM</text>
-    <text x="24" y="58" class="small">PIO Timer DMA</text>
+  <g transform="translate(315 166)">
+    <rect class="card" width="218" height="89" rx="14"/>
+    <text x="20" y="36" class="label">Avalon-MM</text>
+    <text x="20" y="65" class="detail">PIO, timer, and DMA</text>
   </g>
-  <g transform="translate(560 162)">
-    <rect class="chip" width="144" height="78" rx="14"/>
-    <text x="24" y="35" class="label">Nios II</text>
-    <text x="24" y="58" class="small">Bare C</text>
+  <g transform="translate(567 166)">
+    <rect class="card" width="218" height="89" rx="14"/>
+    <text x="20" y="36" class="label">Nios II</text>
+    <text x="20" y="65" class="detail">Bare-metal C</text>
   </g>
-  <g transform="translate(780 162)">
-    <rect class="chip" width="144" height="78" rx="14"/>
-    <text x="24" y="35" class="label">Typst</text>
-    <text x="24" y="58" class="small">Review doc</text>
+  <g transform="translate(819 166)">
+    <rect class="card" width="218" height="89" rx="14"/>
+    <text x="20" y="36" class="label">Typst</text>
+    <text x="20" y="65" class="detail">Review notes</text>
   </g>
-  <text x="58" y="272" class="small">DE10-Standard | hardware-software integration | course lab evidence</text>
 </svg>
